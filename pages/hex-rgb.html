@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 5 - Chuyển Hex sang RGB</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            width: 120px;
+            height: 120px;
+            border: 1px solid #000;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Bài 5: Chuyển đổi màu Hex → RGB</h2>
+
+<label>Nhập mã màu Hex:</label><br>
+<input type="text" id="hex" placeholder="#ff0000">
+<button onclick="convert()">Chuyển đổi</button>
+
+<p>Kết quả RGB: <strong><span id="rgb-output">---</span></strong></p>
+
+<div id="color-box" class="box"></div>
+
+<br>
+<a href="../index.html">⬅ Quay về trang chủ</a>
+
+<!-- LOAD JS Ở CUỐI FILE -->
+<script src="../js/hex-rgb.js"></script>
+</body>
+</html>
